@@ -94,20 +94,4 @@ npm run dev
 
 Visit `http://localhost:3000` to see the application.
 
-### Build for Production
 
-```bash
-# Create optimized production build
-npm run build
-
-# Start production server
-npm start
-```
-
-## Contributors
-
-**Nitin Govardhane** - [GitHub](https://github.com/GovardhaneNitin)  
-**Jitesh Borse** - Co-Developer
-
-MIT World Peace University (MIT-WPU)  
-Master of Computer Applications | 2024-2026
